@@ -1,0 +1,1 @@
+Synthetic example only: message.txt contained the expected greeting. No deployment observed.
